@@ -1,5 +1,8 @@
 {
   "name": "advent-of-code",
   "private": true,
-  "type": "module"
+  "type": "module",
+  "volta": {
+    "node": "25.8.1"
+  }
 }
